@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Monas</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: url("background.jpg") no-repeat center center/cover;
+    }
+
+    .container {
+      min-height: 100vh;
+      background: rgba(0, 0, 0, 0.2);
+      padding: 20px 30px 30px;
+    }
+
+    /* NAVBAR */
+    .menu {
+      display: flex;
+      justify-content: flex-end;
+      gap: 18px;
+      background: rgba(0, 0, 0, 0.55);
+      padding: 12px 22px;
+      border-radius: 14px;
+      width: fit-content;
+      margin-left: auto;
+      margin-bottom: 20px;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    /* BAGIAN ATAS */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      margin-bottom: 30px;
+    }
+
+    .judul-box {
+      flex: 1;
+      min-height: 220px;
+      background: rgba(255, 255, 255, 0);
+      border-radius: 0 0 35px 0;
+      display: flex;
+      align-items: center;
+      padding-left: 40px;
+    }
+
+    .judul-box h1 {
+      color: white;
+      font-size: 64px;
+      font-weight: bold;
+    }
+
+    .gambar-besar {
+      width: 480px;
+      background: white;
+      border-radius: 24px;
+      padding: 5px;
+      flex-shrink: 0;
+    }
+
+    .gambar-besar img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+      display: block;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 22px;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 0;
+      background: #f3f3f3;
+      border-radius: 28px;
+      text-align: center;
+      padding: 18px;
+    }
+
+    .card img {
+      width: 100%;
+      max-width: 260px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 24px;
+      display: block;
+      margin: 0 auto 16px auto;
+    }
+
+    .card h2 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #333;
+      text-align: justify;
+      line-height: 1.5;
+      height: 220px;
+      overflow-y: auto;
+      padding-right: 5px;
+    }
+
+    /* TABLET */
+    @media (max-width: 1100px) {
+      .hero {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .judul-box {
+        min-height: 160px;
+        border-radius: 20px;
+        justify-content: center;
+        padding-left: 0;
+      }
+
+      .judul-box h1 {
+        font-size: 48px;
+        text-align: center;
+      }
+
+      .gambar-besar {
+        width: 100%;
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .cards {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .card {
+        flex: 1 1 calc(50% - 22px);
+        max-width: calc(50% - 11px);
+      }
+    }
+
+    /* HP */
+    @media (max-width: 768px) {
+      .container {
+        padding: 15px;
+      }
+
+      .menu {
+        justify-content: center;
+        width: 100%;
+        margin-left: 0;
+      }
+
+      .menu a {
+        font-size: 16px;
+      }
+
+      .judul-box h1 {
+        font-size: 34px;
+      }
+
+      .gambar-besar img {
+        height: 220px;
+      }
+
+      .cards {
+        flex-direction: column;
+      }
+
+      .card {
+        max-width: 100%;
+      }
+
+      .card h2 {
+        font-size: 24px;
+      }
+
+      .card p {
+        height: auto;
+        max-height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="Form Monas.html">Form</a>
+    </div>
+
+    <div class="hero">
+      <div class="judul-box">
+        <h1>PROFIL MONAS</h1>
+      </div>
+
+      <div class="gambar-besar">
+        <img src="monas besar.jpg" alt="Monas Besar">
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card sejarah">
+        <img src="sejarah.jpg" alt="Sejarah Monas">
+        <h2>Sejarah</h2>
+        <p>
+          Monumen Nasional (Monas) merupakan simbol perjuangan bangsa Indonesia dalam meraih kemerdekaan dari penjajahan. Gagasan pembangunan Monas dicetuskan oleh Presiden Soekarno pada tahun 1950-an sebagai lambang kebanggaan nasional. Untuk mewujudkan ide tersebut, diadakan sayembara desain yang melibatkan banyak arsitek Indonesia. Desain Monas akhirnya dipilih dari karya Friedrich Silaban dan disempurnakan oleh R.M. Soedarsono. Bentuk Monas memiliki makna filosofis yang melambangkan semangat perjuangan bangsa yang tidak pernah padam.
+          <br><br>
+          Pembangunan Monas dimulai pada tahun 1961 dan berlangsung dalam beberapa tahap hingga selesai pada tahun 1975. Monumen ini memiliki tinggi sekitar 132 meter dengan puncak berupa lidah api yang dilapisi emas. Monas terletak di pusat kota Jakarta, tepatnya di Lapangan Medan Merdeka. Selama proses pembangunannya, proyek ini sempat menghadapi berbagai hambatan, seperti keterbatasan dana dan kondisi politik. Kini, Monas menjadi salah satu destinasi wisata sejarah yang penting sekaligus ikon kebanggaan Indonesia.
+        </p>
+      </div>
+
+      <div class="card keunggulan">
+        <img src="keunggulan.jpg" alt="Keunggulan Monas">
+        <h2>Keunggulan</h2>
+        <p>
+          Monumen Nasional (Monas) memiliki berbagai keunggulan yang menjadikannya sebagai salah satu ikon wisata paling terkenal di Jakarta. Salah satu keunggulan utamanya adalah bentuk arsitekturnya yang unik dan sarat makna filosofis. Tugu yang menjulang tinggi melambangkan semangat perjuangan bangsa Indonesia yang tidak pernah padam. Selain itu, bagian puncaknya terdapat lidah api berlapis emas yang menjadi daya tarik utama bagi pengunjung. Keindahan dan simbolisme tersebut membuat Monas memiliki nilai historis sekaligus estetika yang tinggi.
+          <br><br>
+          Keunggulan lainnya terletak pada fasilitas yang lengkap dan pengalaman edukatif yang ditawarkan. Di bagian dalam Monas terdapat museum yang menampilkan diorama sejarah perjuangan Indonesia secara menarik. Pengunjung juga dapat naik ke puncak Monas untuk menikmati pemandangan kota dari ketinggian. Area taman di sekeliling Monas yang luas memungkinkan berbagai aktivitas seperti olahraga dan rekreasi keluarga. Dengan berbagai keunggulan tersebut, Monas menjadi destinasi wisata yang tidak hanya menarik tetapi juga bermanfaat secara edukatif.
+        </p>
+      </div>
+
+      <div class="card fasilitas">
+        <img src="fasilitas.jpg" alt="Fasilitas Monas">
+        <h2>Fasilitas</h2>
+        <p>
+          Monumen Nasional (Monas) memiliki berbagai fasilitas edukatif yang menarik bagi pengunjung di Jakarta. Salah satu fasilitas utamanya adalah museum sejarah yang berada di bagian dasar monumen. Museum ini menampilkan diorama yang menggambarkan perjalanan perjuangan bangsa Indonesia dari masa penjajahan hingga kemerdekaan. Selain itu, terdapat Ruang Kemerdekaan yang menyimpan naskah Proklamasi dan simbol-simbol kenegaraan lainnya. Fasilitas ini memberikan pengalaman belajar sejarah yang mendalam dan interaktif bagi para pengunjung.
+          <br><br>
+          Selain fasilitas edukatif, Monas juga menyediakan berbagai sarana penunjang kenyamanan dan rekreasi. Terdapat lift yang memudahkan pengunjung untuk naik ke puncak Monas dan menikmati pemandangan kota dari ketinggian. Di sekitar monumen, terdapat taman luas yang dapat digunakan untuk berolahraga, piknik, atau sekadar bersantai. Monas juga dilengkapi dengan fasilitas umum seperti toilet, tempat duduk, dan area parkir yang memadai. Dengan fasilitas yang lengkap tersebut, Monas menjadi tempat wisata yang nyaman sekaligus menyenangkan untuk dikunjungi.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
